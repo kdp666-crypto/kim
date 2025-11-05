@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김민수 | 소프트웨어 개발자</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 사이드 네비게이션 -->
+    <aside class="sidebar">
+        <div class="logo">
+            <a href="#">KM</a>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#about" class="nav-link" data-section="about"><span>01.</span> About</a></li>
+                <li><a href="#experience" class="nav-link" data-section="experience"><span>02.</span> Experience</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects"><span>03.</span> Projects</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact"><span>04.</span> Contact</a></li>
+            </ul>
+        </nav>
+        <div class="social-links">
+            <a href="#" aria-label="GitHub" class="social-link">GitHub</a>
+            <a href="#" aria-label="LinkedIn" class="social-link">LinkedIn</a>
+            <a href="#" aria-label="Email" class="social-link">Email</a>
+        </div>
+    </aside>
+
+    <!-- 메인 컨텐츠 -->
+    <main class="main-content">
+        <!-- About 섹션 -->
+        <section id="about" class="section">
+            <div class="section-content">
+                <p class="section-number">01. About Me</p>
+                <div class="intro-container">
+                    <div class="intro-text">
+                        <h1 class="intro-line">
+                            안녕하세요. <span class="highlight">김민수</span>입니다.
+                        </h1>
+                        <h2 class="intro-subtitle">
+                            소프트웨어 개발자로서 사용자에게 가치 있는 서비스를 제공하고 싶습니다.
+                        </h2>
+                        <p class="intro-description">
+                            저는 대학에서 컴퓨터공학을 전공하며 프로그래밍의 기초를 다졌고, 졸업 후 2년간 스타트업에서 웹 개발 업무를 담당했습니다. 빠르게 변화하는 IT 업계에서 새로운 기술을 학습하고 적용하는 것에 큰 흥미를 느끼며, 특히 사용자 경험을 개선하는 기술적 솔루션을 찾는 것을 좋아합니다.
+                        </p>
+                        <p class="intro-description">
+                            귀사는 혁신적인 기술력과 우수한 개발 문화로 업계에서 인정받고 있으며, 이러한 환경에서 저의 기술적 역량을 더욱 발전시키고 의미 있는 프로젝트에 기여하고 싶습니다.
+                        </p>
+                    </div>
+                    <div class="intro-image-wrapper">
+                        <div class="profile-image-container">
+                            <div class="profile-image-border"></div>
+                            <img src="photo.png" alt="김민수 프로필 사진" class="profile-image">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-section">
+                    <h3 class="skills-title">주요 기술 스택</h3>
+                    <ul class="skills-list">
+                        <li>JavaScript (ES6+)</li>
+                        <li>React</li>
+                        <li>Node.js</li>
+                        <li>TypeScript</li>
+                        <li>Python</li>
+                        <li>React Native</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience 섹션 -->
+        <section id="experience" class="section">
+            <div class="section-content">
+                <p class="section-number">02. Where I've Worked</p>
+                <div class="experience-container">
+                    <div class="experience-tabs">
+                        <button class="tab-button active" data-tab="startup">스타트업</button>
+                        <button class="tab-button" data-tab="university">대학교</button>
+                    </div>
+                    <div class="experience-content">
+                        <div class="tab-content active" id="startup">
+                            <h3 class="job-title">웹 개발자 <span class="company">@ 스타트업</span></h3>
+                            <p class="job-period">2022년 - 현재</p>
+                            <ul class="job-description">
+                                <li>React와 Node.js를 활용한 풀스택 웹 애플리케이션 개발</li>
+                                <li>사용자 경험 개선을 위한 프론트엔드 최적화 및 성능 향상</li>
+                                <li>팀 내 코드 리뷰 및 기술 공유를 통한 협업 문화 개선</li>
+                                <li>새로운 기술 스택 도입 및 프로젝트 구조 개선</li>
+                            </ul>
+                        </div>
+                        <div class="tab-content" id="university">
+                            <h3 class="job-title">컴퓨터공학과 학회 멘토 <span class="company">@ 대학교</span></h3>
+                            <p class="job-period">2018년 - 2022년</p>
+                            <ul class="job-description">
+                                <li>후배들에게 프로그래밍 기초 및 고급 개념을 가르치는 멘토링 진행</li>
+                                <li>복잡한 개념을 쉽게 설명하는 능력 개발</li>
+                                <li>팀 프로젝트 및 해커톤 참여를 통한 리더십 발휘</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects 섹션 -->
+        <section id="projects" class="section">
+            <div class="section-content">
+                <p class="section-number">03. Some Things I've Built</p>
+                <div class="projects-grid">
+                    <div class="project-card featured">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <span class="project-type">Featured Project</span>
+                                <h3 class="project-title">지역 상권 활성화 앱</h3>
+                            </div>
+                            <div class="project-description">
+                                <p>교내 해커톤에서 개발한 React Native 기반 모바일 애플리케이션입니다. 백엔드 API 설계부터 프론트엔드 구현까지 전 과정에 참여하여 풀스택 개발 경험을 쌓았습니다. 팀장으로서 5명의 팀원과 함께 48시간 동안 협업하여 완성한 프로젝트로 우수상을 수상했습니다.</p>
+                            </div>
+                            <ul class="project-tech">
+                                <li>React Native</li>
+                                <li>Node.js</li>
+                                <li>MongoDB</li>
+                                <li>Express</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="#" aria-label="External Link">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                                    </svg>
+                                </a>
+                                <a href="#" aria-label="GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact 섹션 -->
+        <section id="contact" class="section">
+            <div class="section-content">
+                <p class="section-number">04. What's Next?</p>
+                <div class="contact-content">
+                    <h2 class="contact-title">연락하기</h2>
+                    <p class="contact-description">
+                        새로운 기회나 프로젝트에 대한 문의를 환영합니다. 언제든지 연락주세요!
+                    </p>
+                    <a href="mailto:contact@example.com" class="contact-button">Say Hello</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>Designed & Built by 김민수</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
